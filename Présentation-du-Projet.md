@@ -16,5 +16,3 @@ Notre chatbot de santé mentale vise à fournir un soutien accessible et immédi
 - [Neo FAROUX](https://github.com/Attom777)
 - Ryan 
 - Hayat
-
-// ## Contact
